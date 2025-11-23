@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MiniERP", "MiniERP.csproj", "{DD14851B-E766-4218-8AD4-6BACD02A0018}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "MiniERP_Setup", "..\MiniERP_Setup\MiniERP_Setup.vdproj", "{BCB59DE8-5A4B-46E1-83DF-E428DA9DECB0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DD14851B-E766-4218-8AD4-6BACD02A0018}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD14851B-E766-4218-8AD4-6BACD02A0018}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD14851B-E766-4218-8AD4-6BACD02A0018}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD14851B-E766-4218-8AD4-6BACD02A0018}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCB59DE8-5A4B-46E1-83DF-E428DA9DECB0}.Debug|Any CPU.ActiveCfg = Debug
+		{BCB59DE8-5A4B-46E1-83DF-E428DA9DECB0}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4B552B20-5B02-4FD4-8300-B7310116BF4F}
+	EndGlobalSection
+EndGlobal
